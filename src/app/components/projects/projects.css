@@ -1,0 +1,158 @@
+/* PROYECTOS */
+
+.projects {
+  min-height: 100vh;
+  padding: 6rem 2rem;
+  background: #0f0f0f;
+  color: white;
+}
+
+.projects .contenedor {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* TITULO */
+
+.projects .titulo {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 4rem;
+  color: white;
+}
+
+/* GRID */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  justify-content: center;
+}
+
+/* CARD */
+
+.project-card {
+  background: #1f1f1f;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.4s;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* HOVER */
+
+.project-card:hover {
+  transform: translateY(-10px);
+}
+
+/* IMAGEN */
+
+.project-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* IMG */
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: 0.4s;
+}
+
+/* EFECTO */
+
+.project-card:hover .project-image img {
+  transform: scale(1.05);
+}
+
+/* INFO */
+
+.project-info {
+  padding: 2rem;
+  color: white;
+}
+
+/* TITULO */
+
+.project-info h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+/* SUBTITULO */
+
+.project-info h4 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: #d1d1d1;
+  font-weight: 400;
+}
+
+/* TECNOLOGIAS */
+
+.project-info p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  font-weight: 500;
+  color: #b0b0b0;
+}
+
+/* COLORES TECH */
+
+.tech-angular {
+  color: #dd0031;
+  font-weight: bold;
+}
+
+.tech-primeng {
+  color: #2196f3;
+  font-weight: bold;
+}
+
+.tech-java {
+  color: #007396;
+  font-weight: bold;
+}
+
+.main .projects .contenedor-proyectos .proyecto .info .sass{
+  color:#cc6699;
+}
+
+.main .projects .contenedor-proyectos .proyecto .info .angular{
+  color:#dd0031;
+}
+
+.main .projects .contenedor-proyectos .proyecto .info .nestjs{
+  color:#ea2845;
+}
+
+.main .projects .contenedor-proyectos .proyecto .info .postgresql{
+  color:#336791;
+}
+
+.main .projects .contenedor-proyectos .proyecto .info .java{
+  color:#f89820;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .main .projects .titulo{
+    font-size:2.3rem;
+  }
+
+  .main .projects{
+    padding:4rem 1rem;
+  }
+
+}

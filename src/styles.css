@@ -1,1 +1,93 @@
 /* You can add global styles to this file, and also import other style files */
+
+html {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+*,
+*::after,
+*::before {
+  box-sizing: inherit;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #0d0d0d;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #E80000;
+  border-radius: 5px;
+}
+
+/* BODY */
+
+body {
+  margin: 0;
+
+  font-family: "Oswald", sans-serif;
+
+  background: #0f0f0f;
+
+  color: #ffffff;
+
+  background-attachment: fixed;
+
+  /* efecto moderno */
+
+  background-image:
+    radial-gradient(circle at top left, rgba(255,0,0,.08), transparent 25%),
+    radial-gradient(circle at bottom right, rgba(255,255,255,.03), transparent 20%);
+}
+
+/* TITULOS */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: white;
+}
+
+/* LINKS */
+
+a {
+  color: white;
+  transition: .3s;
+}
+
+a:hover {
+  color: #E80000;
+}
+
+/* SECCIONES */
+
+section {
+  padding: 5rem 2rem;
+}
+
+/* CONTENEDOR GENERAL */
+
+.contenedor {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* TITULOS GENERALES */
+
+.titulo {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 3rem;
+
+  color: white;
+}

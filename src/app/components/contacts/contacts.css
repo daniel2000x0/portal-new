@@ -1,0 +1,61 @@
+.contact {
+  min-height: 100vh;
+  padding: 6rem 2rem;
+  background: #0f0f0f;
+  color: white;
+}
+
+.contact-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.contact-title {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  color: white;
+}
+
+.contact-description {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 4rem;
+  line-height: 1.8;
+  color: #d1d1d1;
+  font-size: 1.1rem;
+}
+
+.contact-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.contact-card {
+  padding: 2.5rem;
+  border-radius: 20px;
+  text-decoration: none;
+  background: #1f1f1f;
+  border: 1px solid #333;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.contact-card:hover {
+  transform: translateY(-10px);
+  border-color: #555;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+.contact-card h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1.5rem;
+  color: white;
+}
+
+.contact-card p {
+  margin: 0;
+  color: #b0b0b0;
+  line-height: 1.6;
+}

@@ -1,0 +1,32 @@
+.about {
+  min-height: 100vh;
+  padding: 6rem 2rem;
+  background: #0f0f0f;
+  color: white;
+}
+
+.about .contenedor {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.about .titulo {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 4rem;
+  color: white;
+}
+
+.about-content {
+  background: #1f1f1f;
+  padding: 3rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.about-content .description {
+  color: #d1d1d1;
+  font-weight: 400;
+  line-height: 1.8;
+  font-size: 1rem;
+}

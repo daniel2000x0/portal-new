@@ -1,0 +1,110 @@
+.menu {
+  margin-top: 2rem;
+  padding: 0.5rem 1rem;
+  background: rgba(0, 0, 0, 0.5);
+  border-top: 0.1rem solid rgba(86, 86, 86, 0.5);
+  border-bottom: 0.1rem solid rgba(86, 86, 86, 0.5);
+
+  position: sticky;
+  top: 0;
+  z-index: 11;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* MENU LINKS */
+
+.menu .contenedor-menu {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  padding: 0;
+}
+
+.menu .contenedor-menu a {
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  font-size: 0.9rem;
+  line-height: 1rem;
+  text-transform: uppercase;
+
+  transition: 0.3s;
+}
+
+.menu .contenedor-menu a:hover {
+  color: red;
+}
+
+/* HEADER */
+
+.header {
+  width: 100%;
+}
+
+/* CONTENEDOR HEADER */
+
+.header .contenedor-header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* NOMBRE */
+
+.header .contenedor-header .nombre {
+  font-size: 1.8rem;
+  letter-spacing: 0.2rem;
+  font-family: "Indie Flower", sans-serif;
+  font-weight: bold;
+}
+
+/* ANIMACION */
+
+.header .contenedor-header .nombre .fade-in {
+  animation: fadeIn 3s;
+}
+
+/* KEYFRAMES */
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 0.5;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+/* PROFESION */
+
+.header .contenedor-header h2 {
+  width: 14.75rem;
+
+  text-align: center;
+
+  font-family: "Indie Flower", sans-serif;
+
+  letter-spacing: 0.1rem;
+  font-size: 1.2rem;
+}
+
+/* BLOCKQUOTE */
+
+.header .contenedor-header blockquote {
+  line-height: 1.5;
+  font-style: italic;
+  color: #9aa1a9;
+}

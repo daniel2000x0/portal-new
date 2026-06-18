@@ -1,8 +1,21 @@
-    <nav class="menu">
-  <div class="contenedor-menu">
-    <a href="#sobre-mi">Sobre mí</a>
-    <a href="#proyectos">Proyectos</a>
-    <a href="#skill">Habilidades</a>
-    <a href="#contacto">Contacto</a>
+<nav class="menu">
+  <div class="menu-header">
+    <a href="#sobre-mi" class="menu-logo" (click)="closeMenu()">AO</a>
+    <div class="menu-actions">
+      <button class="theme-toggle" (click)="toggleTheme()" [attr.aria-label]="isDarkTheme() ? 'Activar modo claro' : 'Activar modo oscuro'">
+        <i class="fas" [class.fa-moon]="isDarkTheme()" [class.fa-sun]="!isDarkTheme()"></i>
+      </button>
+      <button class="hamburger" (click)="toggleMenu()" [attr.aria-label]="isMenuOpen() ? 'Cerrar menú' : 'Abrir menú'">
+        <span [class.open]="isMenuOpen()"></span>
+        <span [class.open]="isMenuOpen()"></span>
+        <span [class.open]="isMenuOpen()"></span>
+      </button>
+    </div>
+  </div>
+  <div class="contenedor-menu" [class.open]="isMenuOpen()">
+    <a href="#sobre-mi" (click)="closeMenu()">Sobre mí</a>
+    <a href="#skill" (click)="closeMenu()">Habilidades</a>
+    <a href="#proyectos" (click)="closeMenu()">Proyectos</a>
+    <a href="#contacto" (click)="closeMenu()">Contacto</a>
   </div>
 </nav>

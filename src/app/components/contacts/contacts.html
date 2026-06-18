@@ -1,54 +1,58 @@
 <section class="contact" id="contacto">
-
   <div class="contact-container">
-
-    <h2 class="contact-title">
-      Contacto
-    </h2>
-
+    <h2 class="contact-title">Contacto</h2>
     <p class="contact-description">
-      ¿Tienes un proyecto, una oportunidad laboral
-      o deseas comunicarte conmigo?
-      Puedes encontrarme en las siguientes plataformas.
+      ¿Tienes un proyecto, una oportunidad laboral o deseas comunicarte conmigo?
+      Puedes enviarme un mensaje directo o encontrarme en las siguientes plataformas.
     </p>
 
-    <div class="contact-links">
+    <div class="contact-grid">
+      <div class="contact-form-wrapper">
+        <form class="contact-form" (ngSubmit)="submitForm()">
+          <input
+            type="text"
+            name="name"
+            placeholder="Tu nombre"
+            [ngModel]="form().name"
+            (ngModelChange)="form.set({...form(), name: $event})"
+            required
+          />
+          <input
+            type="email"
+            name="email"
+            placeholder="Tu email"
+            [ngModel]="form().email"
+            (ngModelChange)="form.set({...form(), email: $event})"
+            required
+          />
+          <textarea
+            name="message"
+            placeholder="Tu mensaje"
+            rows="5"
+            [ngModel]="form().message"
+            (ngModelChange)="form.set({...form(), message: $event})"
+            required
+          ></textarea>
+          <button type="submit">Enviar mensaje</button>
+          @if (sent()) {
+            <p class="form-success">¡Mensaje enviado! Gracias por contactarme.</p>
+          }
+        </form>
+      </div>
 
-      <a
-        href="https://www.linkedin.com/in/abel-ordo%C3%B1ez-8a67242ab/"
-        target="_blank"
-        class="contact-card"
-      >
-        <h3>LinkedIn</h3>
-        <p>
-          Conecta conmigo profesionalmente.
-        </p>
-      </a>
-
-      <a
-        href="https://github.com/daniel2000x0/daniel2000x0"
-        target="_blank"
-        class="contact-card"
-      >
-        <h3>GitHub</h3>
-        <p>
-          Revisa mis proyectos y repositorios.
-        </p>
-      </a>
-
-      <a
-        href="https://x.com/nekoark430769"
-        target="_blank"
-        class="contact-card"
-      >
-        <h3>Twitter / X</h3>
-        <p>
-          Redes sociales y publicaciones.
-        </p>
-      </a>
-
+      <div class="contact-links">
+        @for (link of socialLinks; track link.name) {
+          <a [href]="link.url" target="_blank" class="contact-card">
+            <div class="contact-card-icon">
+              <i [class]="link.icon"></i>
+            </div>
+            <div>
+              <h3>{{ link.name }}</h3>
+              <p>{{ link.description }}</p>
+            </div>
+          </a>
+        }
+      </div>
     </div>
-
   </div>
-
 </section>

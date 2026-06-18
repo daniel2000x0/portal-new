@@ -1,37 +1,28 @@
 <section class="projects" id="proyectos">
-
   <div class="contenedor">
-
-    <h2 class="titulo">
-      Proyectos Realizados
-    </h2>
-
+    <h2 class="titulo">Proyectos Realizados</h2>
     <div class="projects-grid">
-
-      <div class="project-card">
-
-        <div class="project-image">
-          <a href="https://www.irfeyal.org" target="_blank">
-            <img src="img/proyectos/irfeyal.JPG" alt="Módulo de Asistencias en irfeyal.com">
-          </a>
-        </div>
-
-        <div class="project-info">
-          <h3>Módulo de Asistencias en irfeyal.com</h3>
-          <div class="project-tech">
-            <h4>Tecnologías utilizadas:</h4>
-            <p>
-              <span class="tech-angular">Angular</span> -
-              <span class="tech-primeng">Primeng</span> -
-              <span class="tech-java">Java</span>
-            </p>
+      @for (project of projects; track project.title) {
+        <div class="project-card">
+          <div class="project-image">
+            <a [href]="project.url" target="_blank">
+              <img [src]="project.image" [alt]="project.title" loading="lazy" />
+            </a>
+          </div>
+          <div class="project-info">
+            <h3>{{ project.title }}</h3>
+            <p class="project-description">{{ project.description }}</p>
+            <div class="project-tech">
+              <h4>Tecnologías:</h4>
+              <p>
+                @for (tech of project.techs; track tech.name; let last = $last) {
+                  <span [class]="tech.class">{{ tech.name }}</span>@if (!last) { <span class="tech-sep">·</span> }
+                }
+              </p>
+            </div>
           </div>
         </div>
-
-      </div>
-
+      }
     </div>
-
   </div>
-
 </section>

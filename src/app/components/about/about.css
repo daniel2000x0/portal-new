@@ -5,6 +5,11 @@
   color: white;
 }
 
+[data-theme="light"] .about {
+  background: #fafafa;
+  color: #333;
+}
+
 .about .contenedor {
   max-width: 1200px;
   margin: auto;
@@ -17,6 +22,10 @@
   color: white;
 }
 
+[data-theme="light"] .about .titulo {
+  color: #333;
+}
+
 .about-content {
   background: #1f1f1f;
   padding: 3rem;
@@ -24,9 +33,18 @@
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
 }
 
+[data-theme="light"] .about-content {
+  background: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
 .about-content .description {
   color: #d1d1d1;
   font-weight: 400;
   line-height: 1.8;
   font-size: 1rem;
+}
+
+[data-theme="light"] .about-content .description {
+  color: #555;
 }

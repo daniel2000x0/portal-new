@@ -7,6 +7,11 @@
   color: white;
 }
 
+[data-theme="light"] .skill {
+  background: #fafafa;
+  color: #333;
+}
+
 .skill .contenedor {
   max-width: 1200px;
   margin: auto;
@@ -17,6 +22,10 @@
   font-size: 3rem;
   margin-bottom: 4rem;
   color: white;
+}
+
+[data-theme="light"] .skill .titulo {
+  color: #333;
 }
 
 .skills-grid {
@@ -32,6 +41,11 @@
   padding: 2rem;
   transition: 0.4s;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="light"] .tarjeta {
+  background: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }
 
 .tarjeta:hover {
@@ -61,8 +75,16 @@
   color: white;
 }
 
+[data-theme="light"] .detalles h3 {
+  color: #333;
+}
+
 .detalles p {
   text-align: center;
   color: #d1d1d1;
   line-height: 1.6;
+}
+
+[data-theme="light"] .detalles p {
+  color: #666;
 }

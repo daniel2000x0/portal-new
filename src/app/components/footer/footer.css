@@ -1,171 +1,139 @@
-/* FOOTER */
-
-.footer{
-  background:#0f0f0f;
-
-  color:white;
-
-  padding:4rem 0 0 0;
-
-  border-top:1px solid #222;
+.footer {
+  background: #0f0f0f;
+  color: white;
+  padding: 4rem 0 0 0;
+  border-top: 1px solid #222;
+  position: relative;
 }
 
-/* CONTENEDOR */
-
-.footer .contenedor{
-  max-width:1200px;
-
-  margin:auto;
-
-  padding:0 2rem;
+[data-theme="light"] .footer {
+  background: #fafafa;
+  border-top: 1px solid #e0e0e0;
+  color: #333;
 }
 
-/* REDES */
-
-.footer .contenedor .redes-sociales{
-  display:flex;
-
-  justify-content:center;
-
-  align-items:center;
-
-  gap:1.5rem;
-
-  margin-bottom:2rem;
-
-  flex-wrap:wrap;
+.footer .contenedor {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 2rem;
 }
 
-/* ICONOS */
-
-.footer .contenedor .redes-sociales .social{
-  width:70px;
-  height:70px;
-
-  background:#1f1f1f;
-
-  border-radius:20px;
-
-  position:relative;
-
-  overflow:hidden;
-
-  display:flex;
-
-  align-items:center;
-
-  justify-content:center;
-
-  text-decoration:none;
-
-  transition:.4s;
-
-  box-shadow:
-  0 10px 25px rgba(0,0,0,.35);
+.footer .contenedor .redes-sociales {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
 }
 
-/* ICONO */
-
-.footer .contenedor .redes-sociales .social i{
-  font-size:1.6rem;
-
-  z-index:2;
-
-  transition:.3s;
+.footer .contenedor .redes-sociales .social {
+  width: 70px;
+  height: 70px;
+  background: #1f1f1f;
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: 0.4s;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
 }
 
-/* COLORES */
-
-.footer .contenedor .redes-sociales .linkedin{
-  color:#0e76a8;
+[data-theme="light"] .footer .contenedor .redes-sociales .social {
+  background: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }
 
-.footer .contenedor .redes-sociales .twitter{
-  color:#00acee;
+.footer .contenedor .redes-sociales .social i {
+  font-size: 1.6rem;
+  z-index: 2;
+  transition: 0.3s;
 }
 
-.footer .contenedor .redes-sociales .github{
-  color:#ffffff;
+.footer .contenedor .redes-sociales .linkedin { color: #0e76a8; }
+.footer .contenedor .redes-sociales .twitter { color: #00acee; }
+.footer .contenedor .redes-sociales .github { color: #ffffff; }
+
+[data-theme="light"] .footer .contenedor .redes-sociales .github { color: #333; }
+
+.footer .contenedor .redes-sociales .social::before {
+  content: '';
+  position: absolute;
+  width: 130%;
+  height: 130%;
+  transform: rotate(45deg);
+  left: -120%;
+  top: 90%;
+  transition: 0.5s;
 }
 
-/* EFECTO */
+.footer .contenedor .redes-sociales .linkedin::before { background: #0e76a8; }
+.footer .contenedor .redes-sociales .twitter::before { background: #00acee; }
+.footer .contenedor .redes-sociales .github::before { background: #333; }
 
-.footer .contenedor .redes-sociales .social::before{
-  content:"";
-
-  position:absolute;
-
-  width:130%;
-  height:130%;
-
-  transform:rotate(45deg);
-
-  left:-120%;
-  top:90%;
-
-  transition:.5s;
+.footer .contenedor .redes-sociales .social:hover::before {
+  top: -10%;
+  left: -10%;
 }
 
-/* FONDOS */
-
-.footer .contenedor .redes-sociales .linkedin::before{
-  background:#0e76a8;
+.footer .contenedor .redes-sociales .social:hover {
+  transform: translateY(-8px);
 }
 
-.footer .contenedor .redes-sociales .twitter::before{
-  background:#00acee;
+.footer .contenedor .redes-sociales .social:hover i {
+  color: white;
+  transform: scale(1.2);
 }
 
-.footer .contenedor .redes-sociales .github::before{
-  background:#333333;
+.footer p {
+  margin-top: 2rem;
+  background: #1a1a1a;
+  color: #d1d1d1;
+  text-align: center;
+  padding: 1rem;
+  font-size: 1rem;
+  letter-spacing: 1px;
 }
 
-/* HOVER */
-
-.footer .contenedor .redes-sociales .social:hover::before{
-  top:-10%;
-  left:-10%;
+[data-theme="light"] .footer p {
+  background: #f0f0f0;
+  color: #888;
 }
 
-.footer .contenedor .redes-sociales .social:hover{
-  transform:translateY(-8px);
+.boton-arriba {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #E80000;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(232, 0, 0, 0.3);
+  z-index: 999;
 }
 
-.footer .contenedor .redes-sociales .social:hover i{
-  color:white;
-
-  transform:scale(1.2);
+.boton-arriba:hover {
+  background: #ff2e2e;
+  transform: translateY(-3px);
 }
 
-/* TEXTO */
-
-.footer p{
-  margin-top:2rem;
-
-  background:#1a1a1a;
-
-  color:#d1d1d1;
-
-  text-align:center;
-
-  padding:1rem;
-
-  font-size:1rem;
-
-  letter-spacing:1px;
-}
-
-/* RESPONSIVE */
-
-@media(max-width:768px){
-
-  .footer{
-    padding-top:3rem;
+@media (max-width: 768px) {
+  .footer {
+    padding-top: 3rem;
   }
-
-  .footer .contenedor .redes-sociales .social{
-    width:60px;
-    height:60px;
+  .footer .contenedor .redes-sociales .social {
+    width: 60px;
+    height: 60px;
   }
-
 }

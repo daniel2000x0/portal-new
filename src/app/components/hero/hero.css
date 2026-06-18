@@ -1,174 +1,129 @@
-/* HERO */
-
-.hero{
-  min-height:100vh;
-
-  display:flex;
-  align-items:center;
-  justify-content:center;
-
-  padding:4rem 2rem;
-
-  background:
-  linear-gradient(
-    135deg,
-    #0f0f0f,
-    #1a1a1a
-  );
-
-  color:white;
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 2rem 4rem;
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: white;
 }
 
-/* CONTENEDOR */
-
-.hero-container{
-  width:100%;
-  max-width:1200px;
-
-  display:grid;
-
-  grid-template-columns:
-  repeat(auto-fit,minmax(350px,1fr));
-
-  gap:4rem;
-
-  align-items:center;
+[data-theme="light"] .hero {
+  background: linear-gradient(135deg, #fafafa, #f0f0f0);
+  color: #333;
 }
 
-/* IMAGEN */
-
-.hero-image{
-  display:flex;
-  justify-content:center;
+.hero-container {
+  width: 100%;
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 4rem;
+  align-items: center;
 }
 
-.hero-image img{
-  width:320px;
-  height:320px;
-
-  object-fit:cover;
-
-  border-radius:50%;
-
-  border:5px solid #E80000;
-
-  box-shadow:
-  0 10px 30px rgba(0,0,0,.5);
-
-  transition:.4s;
+.hero-image {
+  display: flex;
+  justify-content: center;
 }
 
-.hero-image img:hover{
-  transform:scale(1.05);
+.hero-image img {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #E80000;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  transition: 0.4s;
 }
 
-/* CONTENIDO */
-
-.hero-content h1{
-  font-size:4rem;
-
-  margin-bottom:1rem;
-
-  line-height:1.1;
+.hero-image img:hover {
+  transform: scale(1.05);
 }
 
-.hero-content h2{
-  font-size:2rem;
-
-  color:#E80000;
-
-  margin-bottom:1.5rem;
-
-  font-weight:400;
+.hero-content h1 {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  line-height: 1.1;
 }
 
-.hero-content p{
-  font-size:1.1rem;
-
-  color:#d1d1d1;
-
-  line-height:1.8;
-
-  margin-bottom:2rem;
-
-  max-width:600px;
+[data-theme="light"] .hero-content h1 {
+  color: #333;
 }
 
-/* BOTONES */
-
-.hero-buttons{
-  display:flex;
-
-  gap:1rem;
-
-  flex-wrap:wrap;
+.hero-content h2 {
+  font-size: 2rem;
+  color: #E80000;
+  margin-bottom: 1.5rem;
+  font-weight: 400;
 }
 
-.hero-buttons a{
-  text-decoration:none;
-
-  padding:1rem 2rem;
-
-  border-radius:10px;
-
-  font-weight:bold;
-
-  transition:.3s;
+.hero-content p {
+  font-size: 1.1rem;
+  color: #d1d1d1;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  max-width: 600px;
 }
 
-/* BOTON PRINCIPAL */
-
-.hero-buttons a:first-child{
-  background:#E80000;
-
-  color:white;
+[data-theme="light"] .hero-content p {
+  color: #666;
 }
 
-.hero-buttons a:first-child:hover{
-  background:#ff2e2e;
-
-  transform:translateY(-3px);
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
 }
 
-/* BOTON SECUNDARIO */
-
-.hero-buttons a:last-child{
-  border:2px solid #E80000;
-
-  color:#E80000;
+.hero-buttons a {
+  text-decoration: none;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
 }
 
-.hero-buttons a:last-child:hover{
-  background:#E80000;
-
-  color:white;
-
-  transform:translateY(-3px);
+.hero-buttons a:first-child {
+  background: #E80000;
+  color: white;
 }
 
-/* RESPONSIVE */
+.hero-buttons a:first-child:hover {
+  background: #ff2e2e;
+  transform: translateY(-3px);
+}
 
-@media(max-width:768px){
+.hero-buttons a:last-child {
+  border: 2px solid #E80000;
+  color: #E80000;
+}
 
-  .hero{
-    text-align:center;
+[data-theme="light"] .hero-buttons a:last-child {
+  color: #E80000;
+}
+
+.hero-buttons a:last-child:hover {
+  background: #E80000;
+  color: white;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    text-align: center;
   }
-
-  .hero-content h1{
-    font-size:2.8rem;
+  .hero-content h1 {
+    font-size: 2.8rem;
   }
-
-  .hero-content h2{
-    font-size:1.5rem;
+  .hero-content h2 {
+    font-size: 1.5rem;
   }
-
-  .hero-buttons{
-    justify-content:center;
+  .hero-buttons {
+    justify-content: center;
   }
-
-  .hero-image img{
-    width:250px;
-    height:250px;
+  .hero-image img {
+    width: 250px;
+    height: 250px;
   }
-
 }

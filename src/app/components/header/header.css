@@ -1,110 +1,182 @@
 .menu {
-  margin-top: 2rem;
-  padding: 0.5rem 1rem;
-  background: rgba(0, 0, 0, 0.5);
-  border-top: 0.1rem solid rgba(86, 86, 86, 0.5);
-  border-bottom: 0.1rem solid rgba(86, 86, 86, 0.5);
-
-  position: sticky;
+  position: fixed;
   top: 0;
-  z-index: 11;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(15, 15, 15, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0 2rem;
 }
 
-/* MENU LINKS */
-
-.menu .contenedor-menu {
-  width: 100%;
-  height: 100%;
-
-  display: flex;
-  align-items: center;
-  justify-content: space-around;
-
-  padding: 0;
+[data-theme="light"] .menu {
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
 }
 
-.menu .contenedor-menu a {
-  text-align: center;
+.menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.menu-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #E80000 !important;
   text-decoration: none;
-  color: white;
-  font-size: 0.9rem;
-  line-height: 1rem;
-  text-transform: uppercase;
+  letter-spacing: 2px;
+}
 
+.menu-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.theme-toggle {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+
+[data-theme="light"] .theme-toggle {
+  color: #333;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="light"] .theme-toggle:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hamburger span {
+  display: block;
+  width: 25px;
+  height: 2px;
+  background: white;
+  border-radius: 2px;
   transition: 0.3s;
 }
 
-.menu .contenedor-menu a:hover {
-  color: red;
+[data-theme="light"] .hamburger span {
+  background: #333;
 }
 
-/* HEADER */
-
-.header {
-  width: 100%;
+.hamburger span.open:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
 }
 
-/* CONTENEDOR HEADER */
+.hamburger span.open:nth-child(2) {
+  opacity: 0;
+}
 
-.header .contenedor-header {
+.hamburger span.open:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+.contenedor-menu {
   display: flex;
-  flex-direction: column;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  height: 0;
+  overflow: hidden;
+  transition: height 0.3s ease;
+  max-width: 1200px;
+  margin: auto;
 }
 
-/* NOMBRE */
-
-.header .contenedor-header .nombre {
-  font-size: 1.8rem;
-  letter-spacing: 0.2rem;
-  font-family: "Indie Flower", sans-serif;
-  font-weight: bold;
+.contenedor-menu.open {
+  height: 200px;
+  padding-bottom: 1rem;
+  flex-direction: column;
 }
 
-/* ANIMACION */
-
-.header .contenedor-header .nombre .fade-in {
-  animation: fadeIn 3s;
+.contenedor-menu a {
+  text-decoration: none;
+  color: white;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  padding: 0.5rem 0;
 }
 
-/* KEYFRAMES */
+[data-theme="light"] .contenedor-menu a {
+  color: #333;
+}
 
-@keyframes fadeIn {
-  0% {
-    opacity: 0;
+.contenedor-menu a:hover {
+  color: #E80000;
+}
+
+@media (min-width: 769px) {
+  .hamburger {
+    display: none !important;
   }
 
-  50% {
-    opacity: 0.5;
+  .contenedor-menu {
+    height: auto !important;
+    flex-direction: row !important;
+    padding-bottom: 0 !important;
   }
 
-  100% {
-    opacity: 1;
+  .menu-header {
+    display: none;
+  }
+
+  .menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    padding: 0 2rem;
+  }
+
+  .menu-actions {
+    position: absolute;
+    right: 2rem;
   }
 }
 
-/* PROFESION */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
 
-.header .contenedor-header h2 {
-  width: 14.75rem;
+  .menu {
+    padding: 0 1rem;
+  }
 
-  text-align: center;
-
-  font-family: "Indie Flower", sans-serif;
-
-  letter-spacing: 0.1rem;
-  font-size: 1.2rem;
-}
-
-/* BLOCKQUOTE */
-
-.header .contenedor-header blockquote {
-  line-height: 1.5;
-  font-style: italic;
-  color: #9aa1a9;
+  .contenedor-menu {
+    flex-direction: column;
+    align-items: center;
+  }
 }
